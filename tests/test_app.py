@@ -8,7 +8,7 @@ class AppTests(unittest.TestCase):
     def test_home(self):
         response = self.client.get("/")
         self.assertEqual(response.status_code, 200)
-        self.assertIn(b" Hi Sharmila,Welcome to DevOps training app is running!", response.data)
+        self.assertIn(b"Hello Hi Sharmila,Welcome to DevOps training app is running!", response.data)
 
     def test_health(self):
         response = self.client.get("/health")
